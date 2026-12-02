@@ -1,0 +1,73 @@
+﻿<Application x:Class="BikeDrive.WPF.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Views/LoginWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary xmlns:conv="clr-namespace:BikeDrive.WPF.Converters">
+
+            <conv:GreaterThan15Converter x:Key="GreaterThan15"/>
+            <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+
+            <Color x:Key="PrimaryBgColor">#FFFFFF</Color>
+            <Color x:Key="SecondaryBgColor">#6A5ACD</Color>
+            <Color x:Key="AccentColor">#4B0082</Color>
+            <Color x:Key="DiscountHighColor">#483D8B</Color>
+
+            <SolidColorBrush x:Key="PrimaryBgBrush"    Color="{StaticResource PrimaryBgColor}"/>
+            <SolidColorBrush x:Key="SecondaryBgBrush"  Color="{StaticResource SecondaryBgColor}"/>
+            <SolidColorBrush x:Key="AccentBrush"       Color="{StaticResource AccentColor}"/>
+            <SolidColorBrush x:Key="DiscountHighBrush" Color="{StaticResource DiscountHighColor}"/>
+
+            <Style TargetType="Window">
+                <Setter Property="FontFamily" Value="Arial"/>
+                <Setter Property="Background" Value="{StaticResource PrimaryBgBrush}"/>
+            </Style>
+            <Style TargetType="TextBlock">
+                <Setter Property="FontFamily" Value="Arial"/>
+            </Style>
+            <Style TargetType="Label">
+                <Setter Property="FontFamily" Value="Arial"/>
+            </Style>
+            <Style TargetType="TextBox">
+                <Setter Property="FontFamily" Value="Arial"/>
+                <Setter Property="Margin" Value="0,2,0,8"/>
+                <Setter Property="Padding" Value="4"/>
+            </Style>
+            <Style TargetType="PasswordBox">
+                <Setter Property="FontFamily" Value="Arial"/>
+                <Setter Property="Margin" Value="0,2,0,8"/>
+                <Setter Property="Padding" Value="4"/>
+            </Style>
+            <Style TargetType="ComboBox">
+                <Setter Property="FontFamily" Value="Arial"/>
+                <Setter Property="Margin" Value="0,2,0,8"/>
+            </Style>
+
+            <Style TargetType="Button">
+                <Setter Property="FontFamily" Value="Arial"/>
+                <Setter Property="Padding" Value="12,6"/>
+                <Setter Property="Margin" Value="4"/>
+                <Setter Property="Background" Value="{StaticResource AccentBrush}"/>
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="Cursor" Value="Hand"/>
+            </Style>
+
+            <Style x:Key="SecondaryButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="Background" Value="{StaticResource SecondaryBgBrush}"/>
+            </Style>
+            <Style x:Key="GhostButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="Background" Value="Transparent"/>
+                <Setter Property="Foreground" Value="{StaticResource AccentBrush}"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="BorderBrush" Value="{StaticResource AccentBrush}"/>
+            </Style>
+            <Style x:Key="GhostButtonWhite" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="Background" Value="Transparent"/>
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="BorderBrush" Value="White"/>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

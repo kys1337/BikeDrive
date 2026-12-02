@@ -1,0 +1,338 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\views\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\views\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\views\\productswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\views\\productswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\views\\productformwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\views\\productformwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\views\\productformwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\views\\productformwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\models\\refitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\models\\refitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\converters\\boolconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\converters\\boolconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|c:\\users\\zazon\\source\\repos\\bikedrive\\bikedrive\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6C767A8-8A91-4B1D-89FB-2710A8D4C0B7}|BikeDrive\\BikeDrive.csproj|solutionrelative:bikedrive\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Services\\ProductService.cs",
+              "RelativeToolTip": "BikeDrive\\Services\\ProductService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAUwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:17:56.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "BikeDrive\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "BikeDrive\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:18:33.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "BikeDrive\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:18:54.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Views\\ProductsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductsWindow.xaml.cs",
+              "RelativeToolTip": "BikeDrive\\Views\\ProductsWindow.xaml.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAUwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:19:31.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductsWindow.xaml",
+              "RelativeDocumentMoniker": "BikeDrive\\Views\\ProductsWindow.xaml",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductsWindow.xaml",
+              "RelativeToolTip": "BikeDrive\\Views\\ProductsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:19:11.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductFormWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductFormWindow.xaml",
+              "RelativeDocumentMoniker": "BikeDrive\\Views\\ProductFormWindow.xaml",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductFormWindow.xaml",
+              "RelativeToolTip": "BikeDrive\\Views\\ProductFormWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:23:02.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductFormWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductFormWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Views\\ProductFormWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Views\\ProductFormWindow.xaml.cs",
+              "RelativeToolTip": "BikeDrive\\Views\\ProductFormWindow.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAUwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:23:21.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\App.config",
+              "RelativeDocumentMoniker": "BikeDrive\\App.config",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\App.config",
+              "RelativeToolTip": "BikeDrive\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-01T13:10:40.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Models\\Product.cs",
+              "RelativeToolTip": "BikeDrive\\Models\\Product.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:15:59.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Data\\Db.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Data\\Db.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Data\\Db.cs",
+              "RelativeToolTip": "BikeDrive\\Data\\Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:16:56.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Services\\AuthService.cs",
+              "RelativeToolTip": "BikeDrive\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:17:40.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RefItem.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Models\\RefItem.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Models\\RefItem.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Models\\RefItem.cs",
+              "RelativeToolTip": "BikeDrive\\Models\\RefItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:16:13.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Models\\User.cs",
+              "RelativeToolTip": "BikeDrive\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:15:45.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BoolConverters.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Converters\\BoolConverters.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Converters\\BoolConverters.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Converters\\BoolConverters.cs",
+              "RelativeToolTip": "BikeDrive\\Converters\\BoolConverters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:40:00.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\App.xaml.cs",
+              "RelativeToolTip": "BikeDrive\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:11:08.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\App.xaml",
+              "RelativeDocumentMoniker": "BikeDrive\\App.xaml",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\App.xaml",
+              "RelativeToolTip": "BikeDrive\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:10:58.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "BikeDrive\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:31:08.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BikeDrive\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\MainWindow.xaml",
+              "RelativeToolTip": "BikeDrive\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T13:09:21.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BikeDrive\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zazon\\source\\repos\\BikeDrive\\BikeDrive\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BikeDrive\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:09:18.673Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
